@@ -47,3 +47,6 @@ Question: You open a fresh terminal and ros2 run lab1_turtle circle_driver fails
 
 1. The overlay is not sourced in that terminal. A fresh shell only sees `/opt/ros/humble`, so `lab1_turtle` is not found; the fix is `source ~/mobile_robotics_ws/install/setup.bash` (or put that line in `~/.bashrc`).
 2. The executable is not registered in `setup.py` `console_scripts` or the package has not been rebuilt after editing, so the entry point is missing from `install/`; the fix is to add the entry `circle_driver = lab1_turtle.circle_driver:main` and run `colcon build --symlink-install --packages-select lab1_turtle` again.
+
+## Github Link
+https://github.com/Aman03-l/mobile-robotics.git
