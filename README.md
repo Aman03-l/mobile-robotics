@@ -7,6 +7,7 @@ Repo ini berisi workspace `mobile_robotics_ws` dengan package `lab1_turtle` dan 
 - `answer/lab1_5024221003.mp4` - rekaman Checkpoint 1 dan Checkpoint 2
 - `answer/lab1_rqt_graph.png` - graph rqt_graph dengan node `ros2 topic echo` terlihat
 - `answer/lab1_answers.md` - jawaban tujuh pertanyaan
+- `answer/lab1_answers.pdf` - jawaban tujuh pertanyaan (versi PDF)
 - `src/lab1_turtle/` - package `lab1_turtle` (`circle_driver` node)
 
 ## Sources
@@ -29,7 +30,7 @@ These are the sources I used while working on Lab 1 and what I took from each. E
 
 ### AI assistance
 
-- CodeBuddy : helped me set up and fix the Ubuntu 22.04 / ROS 2 Humble environment under WSL, fix the rqt_graph display options, and reviewinng my answer
+- CodeBuddy : helped me set up and fix the Ubuntu 22.04 / ROS 2 Humble environment under WSL, fix the rqt_graph display options, and reviewing my answer
 ### Tools on my laptop
 
 - Ubuntu 22.04 on WSL 2 with ROS 2 Humble.
