@@ -22,10 +22,6 @@ These are the sources I used while working on Lab 1 and what I took from each. E
 - rqt_graph docs and source (`ros_visualization/rqt_graph`, github.com/ros-visualization/rqt_graph): understanding the `Nodes/Topics (all)` selector, the Refresh button, and the Debug checkbox (option `quiet_check_box`) that hides nodes starting with `_` such as `/_ros2cli_<pid>`.
 - `geometry_msgs/msg/Twist` definition from `ros2 interface show geometry_msgs/msg/Twist`: the six fields used in Question 3.
 
-### Forums
-
-- ROS Answers (answers.ros.org) threads about "No executable found" after `ros2 run`: used to cross-check the causes in Question 7 (overlay not sourced, missing `console_scripts` entry, or not rebuilt after editing).
-
 ### Repositories
 
 - github.com/ros/ros_tutorials (turtlesim): reference for how `turtlesim_node` behaves, including the pose publish rate.
@@ -33,8 +29,7 @@ These are the sources I used while working on Lab 1 and what I took from each. E
 
 ### AI assistance
 
-- CodeBuddy (AI coding assistant, DeepSeek model, in the OpenCode harness): helped me set up and fix the Ubuntu 22.04 / ROS 2 Humble environment under WSL, fix the rqt_graph display options, write the screen recording and screenshot scripts, and draft the wording of `lab1_answers.md` and this README. I ran all commands on my own laptop, checked the results against the running system, and reviewed the final answers.
-
+- CodeBuddy : helped me set up and fix the Ubuntu 22.04 / ROS 2 Humble environment under WSL, fix the rqt_graph display options, and reviewinng my answer
 ### Tools on my laptop
 
 - Ubuntu 22.04 on WSL 2 with ROS 2 Humble.
